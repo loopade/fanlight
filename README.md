@@ -8,6 +8,8 @@
 
 在 **GIGABYTE B860M D**（Win11 25H2）上实测，用来替代 GCC 的主板灯控。
 
+**下载**：到 [Releases](../../releases/latest) 下载预编译的 `fanlight.exe`（x64，14.8 KB，只依赖系统自带的 `ucrtbase.dll`），或者按下面「编译」自己构建。
+
 ---
 
 ## 为什么需要它
@@ -70,7 +72,7 @@ cl /nologo /O1 /Os /GS- /GR- /EHs-c- /Gy /Gw /GF /MD /DUNICODE /D_UNICODE ^
 
 没有第三方依赖，只用 `hid.lib` + `setupapi.lib` 和系统自带的 `ucrtbase.dll`。
 
-仓库里附的 `fanlight.exe` 就是上面命令的产物（14.8 KB，x64）。
+编译产物 14,848 字节。仓库不存放 exe，构建好的二进制在 Releases 里。
 
 ---
 
